@@ -12,7 +12,8 @@ public class Calculator {
     
     public static double calcularTotal(double subtotal){
         double impuesto = subtotal * 0.13;
-        return subtotal + impuesto;
+        double descuento = subtotal * 0.10;
+        return subtotal - descuento + impuesto;
     }
     
     public static double calcularDescuento(double total, double porcentaje){
